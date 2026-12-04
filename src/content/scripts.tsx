@@ -47,8 +47,7 @@ export function getScript(id: ScriptId): DialogScript {
         icon: '🏠',
         pages: [
           { speaker: profile.shortName, say: `Home sweet home! ${summary[0]}` },
-          { speaker: profile.shortName, say: summary[2] },
-          { speaker: profile.shortName, say: summary[3] },
+          { speaker: profile.shortName, say: summary[1] },
           { speaker: profile.shortName, say: 'And here is my everyday toolkit:', body: <Chips items={STACK} /> },
         ],
       };

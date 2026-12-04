@@ -46,10 +46,8 @@ export const profile = {
 };
 
 export const summary: string[] = [
-  'Machine Learning Engineer with three years of experience taking ML models from development to production, covering deployment automation, model serving, and cloud infrastructure.',
-  '**Stack:** Python and FastAPI, ML frameworks (PyTorch, TensorFlow, XGBoost, CatBoost), MLOps and CI/CD (Kubeflow, Jenkins, GitHub Actions, Docker), and cloud (Kubernetes, Terraform, AWS, Google Cloud).',
-  'Productionized search, recommendation, and computer vision models, reduced Kubeflow pipeline releases to one Jenkins action, and scaled asynchronous ML workloads on Kubernetes with KEDA and Google Pub/Sub.',
-  'Technical owner of eight concurrent ML projects at tiket.com, working closely with DevOps engineers, data scientists, and product managers in Git-based, sprint-based teams.',
+  'Machine Learning Engineer with 2.5 years full-time at tiket.com and 6 months of part-time freelance work, taking ML models to production through deployment automation, serving, and cloud infrastructure.',
+  'Focused on ML and software engineering, working closely with DevOps, data science, and product teams.',
 ];
 
 export const aiLevate: Job = {
@@ -59,9 +57,8 @@ export const aiLevate: Job = {
   dates: 'Apr 2026 - Sep 2026',
   bullets: [
     '**Automated supervisor email routing** by deploying a Python workflow that extracts PDF details with Qwen vision-language models and forwards messages through AWS and Microsoft Entra integrations.',
-    "**Integrated payroll and project-management data** from internal systems and SharePoint-hosted Excel files into Databricks, delivering a deployed integration across the client's existing business data sources.",
+    '**Integrated payroll and project-management data** from internal systems and SharePoint into Databricks.',
     '**Delivered an end-to-end digital credential management platform** with integrated Stripe payments by building and deploying FastAPI and React applications on AWS infrastructure provisioned through Terraform.',
-    'Explained technical trade-offs to a business client and wrote supporting project documentation.',
   ],
 };
 
@@ -71,14 +68,16 @@ export const tiket: Job = {
   role: 'Machine Learning Engineer',
   dates: 'Sep 2022 - Feb 2025',
   bullets: [
-    'Held technical ownership of **eight concurrent ML projects**, designing and deploying Python and FastAPI backends that collectively handled **6,000+ requests per minute** under normal traffic.',
-    '**Reduced Kubeflow releases to one Jenkins pipeline action** by automating Docker image builds, pipeline-manifest creation, and deployment, replacing manual packaging and upload steps for ML pipelines.',
-    '**Reduced idle compute and processing costs** by scaling asynchronous image scoring, hotel-review sentiment analysis, and paraphrasing with queue backlog using Kubernetes, KEDA, and Google Pub/Sub.',
-    '**Enabled query understanding and ranking** by building an ML search orchestration platform with FastAPI, Elasticsearch, XGBoost, and spaCy, combining named entity recognition and phrase-affinity classification.',
-    '**Delivered personalized nearby-location results** by building a real-time, geo-aware recommendation system with CatBoost, Elasticsearch, Redis, BigQuery, and MongoDB for production recommendation workloads.',
-    '**Helped process 100,000+ images weekly** at normal production volume by building TensorFlow and PyTorch image-scoring modules with the team for object detection, image similarity, blur detection, and OCR.',
+    '**Owned eight concurrent ML projects end to end** across price optimization, recommendation, ranking, computer vision, and NLP, from architecture design and code review to feature development with unit tests, performance optimization, production releases, and fixing production issues.',
+    '**Designed and deployed real-time Python and FastAPI services** that handled **6,000+ requests per minute** combined under normal traffic, alongside asynchronous ML workloads on Kubernetes.',
+    '**Mentored an intern** through onboarding, code review, and pair programming, guiding them to ship a model feature refresh pipeline to production.',
+    '**Reduced Kubeflow releases to one Jenkins pipeline action** for training and batch-inference pipelines by automating Docker image builds, pipeline-manifest creation, and deployment.',
+    '**Reduced processing costs by 90% compared with always-on workers** by using KEDA to scale image-scoring, sentiment, and paraphrasing workers to zero when the Pub/Sub backlog was empty.',
+    '**Enabled query understanding and ranking** by building an ML search orchestration platform with Elasticsearch, XGBoost, and spaCy, using named entity recognition and phrase-affinity classification.',
+    '**Delivered personalized nearby-location results** by building a real-time, geo-aware recommendation system with CatBoost, Elasticsearch, Redis, BigQuery, and MongoDB in production.',
+    '**Built a system that processed 100,000+ images weekly** at normal production volume using TensorFlow and PyTorch image-scoring modules for object detection, image similarity, quality, and OCR.',
     '**Built a React dashboard that surfaced production pipeline monitoring information**, giving teams without direct production access visibility into Kubeflow execution status, failures, and existing alerts.',
-    '**Led the initial migration of vision inference workloads to NVIDIA TensorRT** and benchmarked YOLO and EfficientNet implementations in PyTorch to assess GPU inference throughput.',
+    '**Benchmarked 17x faster GPU inference with NVIDIA TensorRT** than TensorFlow, PyTorch, and ONNX while leading the initial migration of computer vision workloads, using YOLO and EfficientNet models.',
   ],
   links: [
     {
@@ -96,42 +95,33 @@ export const tiketStats = [
 
 export const education: School[] = [
   {
-    name: 'University of Melbourne',
+    name: 'The University of Melbourne',
     location: 'Melbourne, Australia',
     degree: 'Master of Computer Science',
-    dates: 'Feb 2025 - Dec 2026 expected',
-    note: 'Awarded the Engineering and IT Graduate Scholarship with a living allowance; completed Machine Learning Applications for Health (H1), Cluster and Cloud Computing (H1), and Research Methods.',
+    dates: 'Feb 2025 - Dec 2026',
+    note: 'Awarded the Engineering and IT Graduate Scholarship with a living allowance; completed Machine Learning Applications for Health (H1), Cluster and Cloud Computing (H1), and Distributed Systems.',
   },
   {
     name: 'Bandung Institute of Technology',
     location: 'West Java, Indonesia',
-    degree: 'Computer Science',
+    degree: 'Bachelor of Computer Science',
     dates: 'Aug 2018 - Jul 2022',
     note: 'Graduated with honors; earned A grades in Artificial Intelligence, Machine Learning, Advanced Machine Learning, Natural Language Processing, Data Science and Data Mining, and Database Management.',
   },
 ];
 
 export const skills: SkillGroup[] = [
-  { name: 'MLOps', items: ['Kubernetes', 'Docker', 'Kubeflow', 'Jenkins', 'GitHub Actions', 'KEDA', 'Terraform', 'AWS', 'Google Cloud'] },
-  { name: 'Serving', items: ['Python', 'SQL', 'FastAPI', 'REST APIs', 'vLLM', 'NVIDIA Triton', 'NVIDIA TensorRT', 'ONNX'] },
+  { name: 'Backend and Cloud', items: ['Python', 'SQL', 'FastAPI', 'REST APIs', 'Google Pub/Sub', 'AWS', 'Google Cloud'] },
   { name: 'Machine Learning', items: ['PyTorch', 'TensorFlow', 'scikit-learn', 'XGBoost', 'CatBoost', 'NLP', 'Computer Vision'] },
-  { name: 'AI and Data', items: ['LLMs', 'RAG', 'MCP', 'Qwen', 'Gemini', 'Milvus', 'Elasticsearch', 'Redis', 'MongoDB', 'BigQuery'] },
-  { name: 'Storage and Observability', items: ['PostgreSQL', 'Databricks', 'Google Pub/Sub', 'Prometheus', 'Jaeger', 'Loki'] },
+  { name: 'LLMs and Serving', items: ['LLMs', 'RAG', 'MCP', 'Qwen', 'Gemini', 'vLLM', 'NVIDIA Triton', 'NVIDIA TensorRT', 'ONNX'] },
+  { name: 'MLOps', items: ['Kubernetes', 'Docker', 'Kubeflow', 'Jenkins', 'GitHub Actions', 'KEDA', 'Terraform', 'Prometheus', 'Jaeger', 'Loki'] },
+  { name: 'Data', items: ['PostgreSQL', 'MongoDB', 'Redis', 'Elasticsearch', 'Milvus', 'BigQuery', 'Databricks'] },
 ];
 
 export const projects: Project[] = [
   {
-    name: 'ESCI Search',
-    stack: ['Python', 'FastAPI', 'Elasticsearch', 'NVIDIA Triton', 'ONNX', 'Docker'],
-    bullets: [
-      '**Built a two-stage product search service** on the Amazon ESCI dataset, where a FastAPI gateway retrieves BM25 candidates from Elasticsearch and reranks them with a cross-encoder served on NVIDIA Triton.',
-      '**Served the cross-encoder as an int8 ONNX model** through a Triton ensemble with server-side tokenization and dynamic batching, and grouped titles by length to reduce padding in rerank requests.',
-    ],
-    link: { label: 'GitHub', href: 'https://github.com/stanleyyoga123/simple-triton-showcase' },
-  },
-  {
     name: 'IncidentBench',
-    stack: ['Python', 'FastAPI', 'Kubernetes', 'MCP', 'Prometheus', 'PostgreSQL'],
+    stack: ['Python', 'Kubernetes', 'MCP', 'vLLM', 'Prometheus', 'Jaeger', 'Loki', 'PostgreSQL'],
     bullets: [
       "**Built a multi-agent system** for my master's thesis that responds to Kubernetes incidents, triggering three LLM agents from Prometheus anomalies to find the root cause, apply a fix, and record lessons learned.",
       '**Made evaluation repeatable with 69 configured scenarios** across three microservice applications, capturing telemetry, agent sessions, and tool-call audits for offline review.',
@@ -142,10 +132,20 @@ export const projects: Project[] = [
     name: 'Jev Resume Screening',
     stack: ['Python', 'FastAPI', 'React', 'OpenRouter', 'GitHub Actions', 'Vercel'],
     bullets: [
-      '**Built a full-stack web app** that compares a resume with a job description and explains each gap, using a Python and FastAPI backend, a React frontend, and LLMs accessed through OpenRouter.',
-      '**Designed a two-step LLM workflow** in which one model turns the job description into editable screening questions and TypeSafe Jev answers each one, separating unmet requirements from missing evidence.',
+      '**Built a full-stack web app to explore TypeSafe Jev**, a newly released structured decision model, that compares a resume with a job description and explains each gap.',
+      '**Designed a two-step LLM workflow** in which one model turns the job description into editable screening questions and Jev answers each one, separating unmet requirements from missing evidence.',
+      '**Automated testing and deployment** with GitHub Actions, running backend and frontend tests on every pull request and deploying both apps to Vercel on merges to main.',
     ],
     link: { label: 'GitHub', href: 'https://github.com/stanleyyoga123/jev-screening' },
+  },
+  {
+    name: 'ESCI Search',
+    stack: ['Python', 'FastAPI', 'Elasticsearch', 'NVIDIA Triton', 'ONNX', 'Docker'],
+    bullets: [
+      '**Built a two-stage product search service** on the Amazon ESCI dataset, where a FastAPI gateway retrieves BM25 candidates from Elasticsearch and reranks them with a cross-encoder served on NVIDIA Triton.',
+      '**Served the cross-encoder as an int8 ONNX model** through a Triton ensemble with server-side tokenization and dynamic batching, and grouped titles by length to reduce padding in rerank requests.',
+    ],
+    link: { label: 'GitHub', href: 'https://github.com/stanleyyoga123/simple-triton-showcase' },
   },
   {
     name: 'TikTekTo',
